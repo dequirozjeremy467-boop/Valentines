@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Will You Be My Valentine?</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffdde1;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #d6336c;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 10px 25px;
+            margin: 15px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 22px;
+            color: #6f42c1;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Will you be my Valentine? 💖</h1>
+
+    <button id="yesBtn" onclick="sayYes()">Yes</button>
+    <button id="noBtn" onclick="shrinkNo()">No</button>
+
+    <div id="message">
+        I know you'll say yes. 💕 <br><br>
+        Meet me at lugawOne tomorrow evening 💫<br><br>
+        - love, amik
+    </div>
+
+    <script>
+        let yesSize = 20;
+        let noSize = 20;
+
+        function shrinkNo() {
+            if (noSize > 5) {
+                noSize -= 2;
+                yesSize += 5;
+
+                document.getElementById("noBtn").style.fontSize = noSize + "px";
+                document.getElementById("yesBtn").style.fontSize = yesSize + "px";
+            }
+        }
+
+        function sayYes() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
