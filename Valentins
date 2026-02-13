@@ -1,0 +1,10 @@
+<h1>Will you be my Valentine? 💖</h1>
+
+<button id="yesBtn" onclick="sayYes()">Yes</button>
+<button id="noBtn" onclick="shrinkNo()">No</button>
+
+<div id="message">
+I know you'll say yes. 💕 <br><br>
+Meet me at lugawOne tomorrow evening 💫<br><br>
+- love, amik
+</div>
